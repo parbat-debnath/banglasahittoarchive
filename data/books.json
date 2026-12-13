@@ -1,0 +1,20 @@
+[
+    {
+        "id": "debdas",
+        "title": "দেবদাস",
+        "author": "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "type": "novel",
+        "description": "একটি বিখ্যাত বাংলা উপন্যাস।",
+        "cover": "assets/covers/debdas.jpg",
+        "totalChapters": 3
+    },
+    {
+        "id": "srikanta",
+        "title": "শ্রীকান্ত",
+        "author": "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "type": "novel",
+        "description": "শরৎচন্দ্র চট্টোপাধ্যায়ের একটি বিখ্যাত উপন্যাস।",
+        "cover": "assets/covers/srikanta.jpg",
+        "totalChapters": 2
+    }
+]
