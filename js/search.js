@@ -32,7 +32,7 @@ function displayResults(results) {
         container.innerHTML = "";
         return;
     }
-    
+
     if(results.length === 0)
     {
         container.textContent = "No results found.";
@@ -48,12 +48,14 @@ function displayResults(results) {
         const author = document.createElement("p");
         author.textContent = book.author;
 
-        const link = document.createElement("a");
+        const href = `pages/reader.html?id=${encodeURIComponent(book.id)}&chapter=1`;
 
-        link.href = `pages/reader.html?id=${encodeURIComponent(book.id)}&chapter=1`;
-        link.textContent = "Read Book";
+        card.append(title, author);
+        card.classList.add("searchResultCard");
 
-        card.append(title, author, link);
+        card.addEventListener("click", () => {
+            window.location.href = href;
+        })
 
         container.appendChild(card);
     });

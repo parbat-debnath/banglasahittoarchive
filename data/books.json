@@ -6,7 +6,8 @@
         "type": "novel",
         "description": "একটি বিখ্যাত বাংলা উপন্যাস।",
         "cover": "assets/covers/debdas.jpg",
-        "totalChapters": 3
+        "totalChapters": 16,
+        "category": "romance"
     },
     {
         "id": "srikanta",
@@ -15,6 +16,207 @@
         "type": "novel",
         "description": "শরৎচন্দ্র চট্টোপাধ্যায়ের একটি বিখ্যাত উপন্যাস।",
         "cover": "assets/covers/srikanta.jpg",
-        "totalChapters": 2
+        "totalChapters": 2,
+        "category": "romance"
+    },
+    {
+        "id": "pather_panchali",
+        "title": "পথের পাঁচালী",
+        "author": "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+        "type": "novel",
+        "description": "অপু ও দুর্গার শৈশব এবং গ্রামীণ বাংলার এক কালজয়ী উপন্যাস।",
+        "cover": "assets/covers/pather_panchali.jpg",
+        "totalChapters": 35,
+        "category": "classic"
+    },
+    {
+        "id": "parineeta",
+        "title": "পরিণীতা",
+        "author": "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "type": "novel",
+        "description": "ললিতা ও শেখরের নিঃশব্দ ভালোবাসা ও সামাজিক টানাপোড়েনের গল্প।",
+        "cover": "assets/covers/parineeta.jpg",
+        "totalChapters": 12,
+        "category": "romance"
+    },
+    {
+        "id": "shesher_kobita",
+        "title": "শেষের কবিতা",
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "type": "novel",
+        "description": "অমিত ও লাবণ্যের রোমান্টিক ও কাব্যিক প্রেমের উপন্যাস।",
+        "cover": "assets/covers/shesher_kobita.jpg",
+        "totalChapters": 15,
+        "category": "romance"
+    },
+    {
+        "id": "chokher_bali",
+        "title": "চোখের বালি",
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "type": "novel",
+        "description": "বিনোদিনী, মহেন্দ্র ও আশার জটিল মনস্তাত্ত্বিক সম্পর্কের উপন্যাস।",
+        "cover": "assets/covers/chokher_bali.jpg",
+        "totalChapters": 55,
+        "category": "drama"
+    },
+    {
+        "id": "kapalkundala",
+        "title": "কপালকুণ্ডলা",
+        "author": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "type": "novel",
+        "description": "বাংলা সাহিত্যের প্রথম রোমান্টিক উপন্যাস, নবকুমার ও কপালকুণ্ডলার কাহিনি।",
+        "cover": "assets/covers/kapalkundala.jpg",
+        "totalChapters": 32,
+        "category": "romance"
+    },
+    {
+        "id": "anandamath",
+        "title": "আনন্দমঠ",
+        "author": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "type": "novel",
+        "description": "সন্ন্যাসী বিদ্রোহ ও দেশপ্রেমের পটভূমিতে রচিত ঐতিহাসিক উপন্যাস।",
+        "cover": "assets/covers/anandamath.jpg",
+        "totalChapters": 44,
+        "category": "historical"
+    },
+    {
+        "id": "aranyak",
+        "title": "আরণ্যক",
+        "author": "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+        "type": "novel",
+        "description": "প্রকৃতি ও অরণ্য জীবনের অপূর্ব সৌন্দর্য নিয়ে লেখা উপন্যাস।",
+        "cover": "assets/covers/aranyak.jpg",
+        "totalChapters": 18,
+        "category": "nature"
+    },
+    {
+        "id": "chander_pahar",
+        "title": "চাঁদের পাহাড়",
+        "author": "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+        "type": "novel",
+        "description": "শঙ্করের আফ্রিকার দুর্গম অরণ্য ও পর্বতে রোমাঞ্চকর অভিযানের গল্প।",
+        "cover": "assets/covers/chander_pahar.jpg",
+        "totalChapters": 14,
+        "category": "adventure"
+    },
+    {
+        "id": "charitraheen",
+        "title": "চরিত্রহীন",
+        "author": "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "type": "novel",
+        "description": "সতীশ, সাবিত্রী ও কিরণময়ীর জীবনের জটিল প্রেম ও সামাজিক সংগ্রামের উপন্যাস।",
+        "cover": "assets/covers/charitraheen.jpg",
+        "totalChapters": 49,
+        "category": "drama"
+    },
+    {
+        "id": "palli_samaj",
+        "title": "পল্লীসমাজ",
+        "author": "শরৎচন্দ্র চট্টোপাধ্যায়",
+        "type": "novel",
+        "description": "গ্রামীণ বাংলার সমাজব্যবস্থা, কুসংস্কার এবং রমেশ ও রমার ভালোবাসার গল্প।",
+        "cover": "assets/covers/palli_samaj.jpg",
+        "totalChapters": 18,
+        "category": "social"
+    },
+    {
+        "id": "gora",
+        "title": "গোরা",
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "type": "novel",
+        "description": "ধর্ম, জাতীয়তাবাদ ও মানবতার সংঘাত নিয়ে লেখা রবীন্দ্রনাথের মহাকাব্যিক উপন্যাস।",
+        "cover": "assets/covers/gora.jpg",
+        "totalChapters": 76,
+        "category": "classic"
+    },
+    {
+        "id": "noukadubi",
+        "title": "নৌকাডুবি",
+        "author": "রবীন্দ্রনাথ ঠাকুর",
+        "type": "novel",
+        "description": "নৌকাডুবির ঘটনায় বদলে যাওয়া দুটি জীবনের ভাগ্য ও সম্পর্কের গল্প।",
+        "cover": "assets/covers/noukadubi.jpg",
+        "totalChapters": 52,
+        "category": "drama"
+    },
+    {
+        "id": "padma_nadir_majhi",
+        "title": "পদ্মা নদীর মাঝি",
+        "author": "মানিক বন্দ্যোপাধ্যায়",
+        "type": "novel",
+        "description": "পদ্মা তীরের জেলেদের জীবনসংগ্রাম, কুবের ও কপিলার বাস্তববাদী উপন্যাস।",
+        "cover": "assets/covers/padma_nadir_majhi.jpg",
+        "totalChapters": 15,
+        "category": "realism"
+    },
+    {
+        "id": "putul_nacher_itikatha",
+        "title": "পুতুলনাচের ইতিকথা",
+        "author": "মানিক বন্দ্যোপাধ্যায়",
+        "type": "novel",
+        "description": "গ্রাম্য জীবনের কুসংস্কার, নিয়তি ও মানুষের অসহায়ত্বের মনস্তাত্ত্বিক আখ্যান।",
+        "cover": "assets/covers/putul_nacher_itikatha.jpg",
+        "totalChapters": 12,
+        "category": "classic"
+    },
+    {
+        "id": "sonar_kella",
+        "title": "সোনার কেল্লা",
+        "author": "সত্যজিৎ রায়",
+        "type": "novel",
+        "description": "ফেলুদা, তোপসে ও জটায়ুর রাজস্থানের মরুভূমিতে রহস্যভেদের উপন্যাস।",
+        "cover": "assets/covers/sonar_kella.jpg",
+        "totalChapters": 14,
+        "category": "mystery"
+    },
+    {
+        "id": "baksho_rahasya",
+        "title": "বাক্স রহস্য",
+        "author": "সত্যজিৎ রায়",
+        "type": "novel",
+        "description": "একটি হারানো পাণ্ডুলিপি ও লাল বাক্সকে কেন্দ্র করে ফেলুদার টানটান গোয়েন্দা গল্প।",
+        "cover": "assets/covers/baksho_rahasya.jpg",
+        "totalChapters": 11,
+        "category": "mystery"
+    },
+    {
+        "id": "satyanneshi",
+        "title": "সত্যান্বেষী",
+        "author": "শরদিন্দু বন্দ্যোপাধ্যায়",
+        "type": "novel",
+        "description": "ব্যোমকেশ বক্সীর প্রথম গোয়েন্দা কাহিনি, যেখানে মেসবাড়ির খুনের রহস্য উন্মোচিত হয়।",
+        "cover": "assets/covers/satyanneshi.jpg",
+        "totalChapters": 7,
+        "category": "mystery"
+    },
+    {
+        "id": "durgeshnandini",
+        "title": "দুর্গেশনন্দিনী",
+        "author": "বঙ্কিমচন্দ্র চট্টোপাধ্যায়",
+        "type": "novel",
+        "description": "মুঘল ও পাঠানদের যুদ্ধের পটভূমিতে লেখা বাংলা সাহিত্যের প্রথম সার্থক উপন্যাস।",
+        "cover": "assets/covers/durgeshnandini.jpg",
+        "totalChapters": 38,
+        "category": "historical"
+    },
+    {
+        "id": "kalbela",
+        "title": "কালবেলা",
+        "author": "সমরেশ মজুমদার",
+        "type": "novel",
+        "description": "নকশাল আন্দোলনের উত্তাল সময়ে অনিমেষ ও মাধবীলতার প্রেম ও সংগ্রামের উপন্যাস।",
+        "cover": "assets/covers/kalbela.jpg",
+        "totalChapters": 28,
+        "category": "historical"
+    },
+    {
+        "id": "chowringhee",
+        "title": "চৌরঙ্গী",
+        "author": "শংকর",
+        "type": "novel",
+        "description": "কলকাতার শাহজাহান হোটেলের ভেতরের অজানা সব মানুষের জীবন ও ব্যথার গল্প।",
+        "cover": "assets/covers/chowringhee.jpg",
+        "totalChapters": 16,
+        "category": "drama"
     }
 ]

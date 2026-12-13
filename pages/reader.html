@@ -3,9 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/reader.css">
     <title>Document</title>
 </head>
 <body>
+    <div id="homeBtn">
+        <img src="../assets/images/home.png" alt="Home">
+        <p>Home</p>
+
+    </div>
     <header>
         <h1 id="bookTitle"></h1>
         <p id="bookAuthor"></p>
@@ -19,6 +25,8 @@
             <button id="previous">Previous</button>
             <button id="next">Next</button>
         </nav>
+        <h3 class="chapterNavHeading">Chapters</h3>
+        <div id="chapterNav"></div>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>

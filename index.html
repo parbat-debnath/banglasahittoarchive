@@ -3,12 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bangla Sahitto | Homepage</title>
+    <title>Bangla Sahitto Archive | Homepage</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <input type="text" id="searchBar" placeholder="Search author, title">
-    <button id="searchBtn">Search</button>
+    <header>
+        <h1 class="logo">বাংলা সাহিত্য আর্কাইভ</h1>
+        <p class="tagline">জনপ্রিয় বাংলা সাহিত্যের সমাহার</p>
+    </header>
+
+    <div class="search">
+        <input type="search" id="searchBar" placeholder="Search author, title">
+        <button id="searchBtn">Search</button>
+    </div>
     <div id="searchResults"></div>
+
+    <h2 class="catelogHeading">CATELOG</h2>
+    <main id="book-catalog"></main>
     
     <script type="module" src="js/main.js"></script>
     <script type="module" src="js/dom.js"></script>
