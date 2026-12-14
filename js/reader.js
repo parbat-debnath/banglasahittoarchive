@@ -61,7 +61,11 @@ async function loadChapter(book) {
         console.log(html);
         
     } catch (error) {
-        readerElement.textContent = "Chapter could not be loaded.";
+        const errorElement = document.createElement("div");
+        errorElement.classList.add("errorElement");
+        errorElement.textContent = "Chapter could not be loaded.";
+        readerElement.innerHTML = "";
+        readerElement.appendChild(errorElement);
         console.error(error);
     }
 }

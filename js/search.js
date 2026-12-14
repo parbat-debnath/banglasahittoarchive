@@ -19,7 +19,8 @@ function searchBooks(query) {
             book.title.toLowerCase().includes(query) ||
             book.author.toLowerCase().includes(query) ||
             book.description.toLowerCase().includes(query) ||
-            book.id.toLowerCase().includes(query)
+            book.id.toLowerCase().includes(query) ||
+            book.category.toLowerCase().includes(query)
         );
     });
 }

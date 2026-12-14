@@ -21,18 +21,33 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+:root {  
+  --color-bg:#F0EFEB;  /* Background*/  
+  --color-surface:#D4D4D4;  /* Cards, panels */  
+  --color-text-primary: #283618;  /* Body text*/  
+  --color-text-secondary: #B7B7A4;  /* Captions, labels */  
+  --color-accent:#595F39;  /* Buttons, links*/  
+  --color-border:  #C4C5BA;  /* Dividers*/
+}
+
 body {
   font-family: "KalpurushCustom", "EBGaramondCustom", Georgia, serif;
   line-height: 1.75;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
 }
 
 header {
   padding: 20px;
 }
 
+header .tagline{
+  color: var(--color-text-secondary);
+}
+
 .search {
   display: flex;
-  justify-content: space-around;
+  justify-content: center;
   margin: 20px;
 }
 .search #searchBar{
@@ -40,7 +55,7 @@ header {
   padding: 8px;
   border: none;
   border-radius: 0px;
-  border: 1px solid black;
+  border: 1px solid var(--color-border);
   border-top-left-radius: 16px;
   border-bottom-left-radius: 16px;
   outline: none;
@@ -48,18 +63,19 @@ header {
 }
 .search #searchBtn{
   padding-left: 15px;
+  background-color: var(--color-surface);
   padding-right: 15px;
-  border: 1px solid black;
+  border: 1px solid var(--color-border);
   border-left: none;
   border-top-right-radius: 16px;
   border-bottom-right-radius: 16px;
+  color: var(--color-text-primary);
 
 }
-
+#searchResults {
+  padding: 20px;
+}
 .searchResultCard {
-  padding: 10px;
-  margin-left: 10px;
-  margin-right: 10px;
   padding-top: 10px;
   padding-bottom: 10px;
   border-bottom: 1px solid gray;
