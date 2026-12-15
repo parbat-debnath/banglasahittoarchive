@@ -22,18 +22,23 @@
 }
 
 :root {  
-  --color-bg:#F0EFEB;  /* Background*/  
-  --color-surface:#D4D4D4;  /* Cards, panels */  
-  --color-text-primary: #283618;  /* Body text*/  
-  --color-text-secondary: #B7B7A4;  /* Captions, labels */  
-  --color-accent:#595F39;  /* Buttons, links*/  
+  --color-bg: #b5b5b5;  /* Background*/  
+  --color-surface:#f1f1f1;  /* Cards, panels */  
+  --color-text-primary: #04283d;  /* Body text*/  
+  --color-text-secondary: gray;  /* Captions, labels */  
+  --color-accent: #f1f1f1;  /* Buttons, links*/  
   --color-border:  #C4C5BA;  /* Dividers*/
+}
+
+.hero {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
+    url("../assets/images/background.png");
 }
 
 body {
   font-family: "KalpurushCustom", "EBGaramondCustom", Georgia, serif;
   line-height: 1.75;
-  background-color: var(--color-bg);
   color: var(--color-text-primary);
 }
 
@@ -69,7 +74,7 @@ header .tagline{
   border-left: none;
   border-top-right-radius: 16px;
   border-bottom-right-radius: 16px;
-  color: var(--color-text-primary);
+  color: #212121;
 
 }
 #searchResults {
@@ -95,6 +100,8 @@ main section {
 }
 main section h2 {
   font-size: 15px;
+  border-bottom: 1px solid var(--color-border);
+
 }
 main section .list {
   margin-left: 20px;
@@ -136,6 +143,9 @@ main section .list li a:visited {
   .upPart .search #searchBtn{
     border-top-right-radius: 50px;
     border-bottom-right-radius: 50px;
+    border: 1px solid var(--color-bg);
+    border-left: none;
+    background-color: var(--color-surface);
   }
   .catelogHeading {
     font-size: 30px;
@@ -152,7 +162,7 @@ main section .list li a:visited {
     border: 1px solid var(--color-border);
     width: 300px;
     border-radius: 20px;
-    background-color: #fbfaf6;
+    backdrop-filter: blur(2px);
   }
   main section h2{
     font-size: 20px;
