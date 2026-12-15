@@ -28,30 +28,45 @@
   --color-accent: #f1f1f1;  /* Buttons, links*/  
   --color-border:  #C4C5BA;  /* Dividers*/
 }
+html
+{
+    scroll-behavior: smooth;
+}
 
 body {
-  font-family: "KalpurushCustom", "EBGaramondCustom", Georgia, serif;
-  color: var(--color-text-primary);
-  padding-top: 50px;
+    font-family: "KalpurushCustom", "EBGaramondCustom", Georgia, serif;
+    color: var(--color-text-primary);
+    padding-top: 50px;
 }
 .hero {
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
     url("../assets/images/background.png");
 }
-#homeBtn {
-    display: flex;
-    align-items: center;
-    background-color: var(--color-accent);
-    border-bottom: 1px solid var(--color-bg);
+.navBar {
     width: 100%;
     position: fixed;
     top: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: var(--color-accent);
+    border-bottom: 1px solid var(--color-bg);
+}
+.navBar a {
+    text-decoration: none;
+    color: var(--color-text-primary);
+}
+#homeBtn {
+    display: flex;
+    align-items: center;
+    
 }
 #homeBtn img{
     width: 20px;
     height: 20px;
-    margin: 20px;
     margin-right: 10px;
 }
 .errorElement {
