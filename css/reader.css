@@ -21,22 +21,32 @@
 }
 
 :root {  
-  --color-bg:#F0EFEB;  /* Background*/  
-  --color-surface:#D4D4D4;  /* Cards, panels */  
-  --color-text-primary: #283618;  /* Body text*/  
-  --color-text-secondary: #B7B7A4;  /* Captions, labels */  
-  --color-accent:#595F39;  /* Buttons, links*/  
+  --color-bg: #b5b5b5;  /* Background*/  
+  --color-surface:#f1f1f1;  /* Cards, panels */  
+  --color-text-primary: #04283d;  /* Body text*/  
+  --color-text-secondary: gray;  /* Captions, labels */  
+  --color-accent: #f1f1f1;  /* Buttons, links*/  
   --color-border:  #C4C5BA;  /* Dividers*/
 }
 
 body {
   font-family: "KalpurushCustom", "EBGaramondCustom", Georgia, serif;
-  background-color: var(--color-bg);
   color: var(--color-text-primary);
+  padding-top: 50px;
+}
+.hero {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
+    url("../assets/images/background.png");
 }
 #homeBtn {
     display: flex;
     align-items: center;
+    background-color: var(--color-accent);
+    border-bottom: 1px solid var(--color-bg);
+    width: 100%;
+    position: fixed;
+    top: 0px;
 }
 #homeBtn img{
     width: 20px;
@@ -98,18 +108,33 @@ nav button:disabled {
     margin: 5px;
     width: 40px;
     background-color: transparent;
-    border: 1px solid var(--color-accent);
+    border: 1px solid var(--color-text-primary);
     border-radius: 0px;
     color: var(--color-text-primary);
     transition: 0.2s;
 }
 #chapterNav .active {
     background-color: transparent;
-    background-color: var(--color-accent);
+    background-color: var(--color-text-primary);
     color: white;
 }
 #chapterNav .navBox:hover {
     background-color: transparent;
     background-color: #212121;
     color: white;
+}
+@media (min-width : 1024px) {
+    
+    .wrapper {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    #reader {
+        width: 50%;
+    }
+    #reader p {
+        font-size: 20px;
+    }
 }
